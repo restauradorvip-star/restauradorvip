@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logitech MX Master 3 - Produtividade sem Limites</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Seções Genéricas */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #111;
+        }
+
+        /* Botão CTA */
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25D366;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            transition: transform 0.2s, background-color 0.2s;
+            margin-top: 15px;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1eb857;
+            transform: translateY(-2px);
+        }
+
+        /* Layout Lado a Lado (Grid) */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* Bloco 1: Hero Header */
+        .hero {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            color: #fff;
+            padding: 80px 0;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 25px;
+        }
+
+        .product-img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Bloco 2: Vídeo */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            background-color: #000;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Bloco 3: Recursos */
+        .feature-card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        /* Bloco 4: Galeria */
+        .option-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        /* Bloco 5: Preço e Prazo */
+        .pricing-box {
+            background: #fff;
+            border: 2px solid #25D366;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .price-old {
+            text-decoration: line-through;
+            color: #888;
+            font-size: 1.2rem;
+        }
+
+        .price-new {
+            font-size: 3rem;
+            color: #111;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .delivery-info {
+            background: #eafaf1;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            color: #1b7e42;
+            font-weight: 600;
+        }
+
+        /* Responsividade para Celulares */
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .price-new {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BLOCO 1: HEADER / HERO -->
+    <header class="hero">
+        <div class="container grid-2">
+            <div>
+                <h1>Logitech MX Master 3</h1>
+                <p>O mouse definitivo para alta produtividade, ergonomia avançada e controle absoluto.</p>
+                <a href="https://wa.me/SEUNUMERO" class="btn-whatsapp">📲 Quero Garantir o Meu no WhatsApp</a>
+            </div>
+            <div>
+                <img src="https://resource.logitech.com/w_2443,h_1374,ar_16:9,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-3s/2025-update/mx-master-3s-bluetooth-edition-top-view-graphite-new-1.png" alt="Logitech MX Master 3 - Visão Superior" class="product-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- BLOCO 2: VÍDEO E DEMONSTRAÇÃO -->
+    <section>
+        <div class="container grid-2">
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/aOF-eVibv70?si=NMincHKNzAnBLKNR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div>
+                <h2>Veja o MX Master 3 em Ação</h2>
+                <p style="margin: 15px 0;">Descubra como a roda MagSpeed eletromagnética e os atalhos ergonômicos podem acelerar seu fluxo de trabalho diário em até 3x.</p>
+                <a href="https://wa.me/SEUNUMERO" class="btn-whatsapp">📲 Falar no WhatsApp sobre o Vídeo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOCO 3: RECURSOS E FOTOS -->
+    <section style="background-color: #fff;">
+        <div class="container">
+            <h2 class="section-title">Recursos Projetados para Alta Performance</h2>
+            <div class="grid-3">
+                <div class="feature-card">
+                    <h3>⚡ Rolagem MagSpeed</h3>
+                    <p>Rola 1.000 linhas em 1 segundo com precisão de pixel e silêncio absoluto.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🖐️ Ergonomia Avançada</h3>
+                    <p>Design esculpido sob medida para apoiar sua mão e pulso em uma postura natural.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🖥️ Multi-computadores</h3>
+                    <p>Trabalhe em até 3 computadores simultaneamente trocando arquivos entre eles.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://wa.me/SEUNUMERO" class="btn-whatsapp">📲 Quero Essa Tecnologia no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOCO 4: GALERIA E DETALHES DO PRODUTO -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Conheça o Produto em Detalhes</h2>
+            <div class="grid-2">
+                <div class="option-card">
+                    <img src="https://resource.logitech.com/w_2443,h_1374,ar_16:9,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-3s/2025-update/mx-master-3s-bluetooth-edition-left-front-view-graphite-new-8.png" alt="Logitech MX Master 3 - Vista Lateral" class="product-img">
+                    <h3 style="margin-top: 15px;">Design Ergonômico e Lateral</h3>
+                    <p>Atalhos e rolagem lateral estrategicamente posicionados.</p>
+                </div>
+                <div class="option-card">
+                    <img src="https://resource.logitech.com/w_2443,h_1374,ar_16:9,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-3s/2025-update/mx-master-3s-bluetooth-edition-bottom-view-graphite-new-5.png" alt="Logitech MX Master 3 - Base e Sensor" class="product-img">
+                    <h3 style="margin-top: 15px;">Sensor de Alta Precisão</h3>
+                    <p>Funciona até mesmo sobre vidro com máxima precisão.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="https://wa.me/SEUNUMERO" class="btn-whatsapp">📲 Consultar Disponibilidade no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOCO 5: PREÇO E PRAZO -->
+    <section style="background-color: #fff;">
+        <div class="container">
+            <div class="pricing-box">
+                <h2>Oferta Especial por Tempo Limitado</h2>
+                <p class="price-old">De: R$ 899,00</p>
+                <p class="price-new">R$ 599,00 à vista</p>
+                <p>ou em até 12x no cartão de crédito</p>
+                
+                <div class="delivery-info">
+                    🚀 Envio Imediato | Entrega Garantida em 2 a 5 Dias Úteis
+                </div>
+
+                <a href="https://wa.me/SEUNUMERO" class="btn-whatsapp" style="font-size: 1.3rem;">📲 Pedir Agora pelo WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOCO 6: GARANTIA E RODAPÉ -->
+    <section style="background-color: #111; color: #fff; text-align: center;">
+        <div class="container">
+            <h2>Compra 100% Segura e Garantida</h2>
+            <p style="margin: 15px 0; color: #aaa;">Produto original na cor Grafite, na caixa lacrada e com garantia nacional.</p>
+            <a href="https://wa.me/SEUNUMERO" class="btn-whatsapp">📲 Atendimento Direto no WhatsApp</a>
+        </div>
+    </section>
+
+</body>
+</html>
